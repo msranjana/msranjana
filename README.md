@@ -19,7 +19,6 @@
 
 **Software Engineer | AI/ML | Open Source Contributor**
 
-Building LLM-powered systems, backend services and ML pipelines. Merged **30+ PRs across 20 open source projects**, from Mozilla and WordPress to Apache Fineract.
 
 <!--[![Portfolio](https://img.shields.io/badge/Portfolio-ranjanams.tech-0A0A0A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ranjanams.tech)-->
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ranjanams-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ranjanams)
