@@ -1,4 +1,3 @@
-<h1 align="center">Hey there ! I'm Ranjana ^_^</h1>
 <!--
 ![](./profile-3d-contrib/profile-night-green.svg)
 -->
@@ -9,18 +8,55 @@
   </a>
 </p>
 
-<h1 align="left"> Hey There ! I'm Ranjana ^_^ </h1>
-
+<h1 align="center">Hey there ! I'm Ranjana ^_^</h1>
+<!--
 <p align="left">
   <img src="https://komarev.com/ghpvc/?username=msranjana&label=Profile%20views&color=61DAFB&style=flat" alt="Profile Views" />
 </p>
+-->
+<div align="center">
 
-<h3 align="left">I’m a final year CSE student curious about learning and experiencing new things.</h3>
+
+**Software Engineer | AI/ML | Open Source Contributor**
+
+Building LLM-powered systems, backend services and ML pipelines. Merged **30+ PRs across 20 open source projects**, from Mozilla and WordPress to Apache Fineract.
+
+<!--[![Portfolio](https://img.shields.io/badge/Portfolio-ranjanams.tech-0A0A0A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ranjanams.tech)-->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ranjanams-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ranjanams)
+[![GitHub](https://img.shields.io/badge/GitHub-msranjana-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/msranjana)
+
+</div>
+
+---
 
 
+##  Open Source Contributions
+Below are few merged PRs
 
-## ⚡ Tech Stack
+| Project | What I contributed | PRs |
+|---|---|---|
+| **[Mozilla Pontoon](https://github.com/mozilla/pontoon)** (localization platform) | Fixed approve-button hover state in the UI | [#4309](https://github.com/mozilla/pontoon/pull/4309) |
+| **[WordPress Performance](https://github.com/WordPress/performance)** | Added CI concurrency groups to cancel superseded workflow runs | [#2599](https://github.com/WordPress/performance/pull/2599) |
+| **[Apache Fineract Back-office UI](https://github.com/apache/fineract-backoffice-ui)** (core banking) | i18n for savings-account actions; fixed test baseline for restricted globals | [#237](https://github.com/apache/fineract-backoffice-ui/pull/237) , [#690](https://github.com/apache/fineract-backoffice-ui/pull/690) |
+| **[Kestra · plugin-minio](https://github.com/kestra-io/plugin-minio)** | Feature: optional copy-source preconditions for object copy | [#178](https://github.com/kestra-io/plugin-minio/pull/178) |
+| **[Corsair](https://github.com/corsairdev/corsair)** (agent integration layer) | **Security:** fail-closed webhook-secret handling for Vercel and Intercom; docs and template fixes (7 PRs) | [#830](https://github.com/corsairdev/corsair/pull/830) , [#817](https://github.com/corsairdev/corsair/pull/817) , [#1411](https://github.com/corsairdev/corsair/pull/1411) |
+| **[Repowise](https://github.com/repowise-dev/repowise)** (codebase intelligence) | Retry logic for decision mining; health-scoring fix for Python overload stubs; refactor-helper fix | [#5096](https://github.com/repowise-dev/repowise/pull/5096) , [#2764](https://github.com/repowise-dev/repowise/pull/2764) , [#3938](https://github.com/repowise-dev/repowise/pull/3938) |
+| **[OpenSRE](https://github.com/Tracer-Cloud/opensre)** (AI SRE agents) | Capped guardrail matches; cleaned issue references from comments | [#4405](https://github.com/Tracer-Cloud/opensre/pull/4405) , [#4371](https://github.com/Tracer-Cloud/opensre/pull/4371) |
+| **[Atomic](https://github.com/bastani-inc/atomic)** (verifiable coding-agent runtime) | Feature: workflow action exposing safe model-catalog metadata | [#1797](https://github.com/bastani-inc/atomic/pull/1797) |
+| **[Moss](https://github.com/usemoss/moss)** (AI retrieval layer) | Dependency upgrade (postcss) | [#439](https://github.com/usemoss/moss/pull/439) |
+| **[Clayseal Identity](https://github.com/clayseal/clayseal-identity)** (runtime identity for AI agents) | Docs: sidecar/gateway deployment pattern with key-assignment guide | [#27](https://github.com/clayseal/clayseal-identity/pull/27) |
+| **[Neo.mjs](https://github.com/neomjs/neo)** | Unit test coverage for `Neo.util.Array` | [#15343](https://github.com/neomjs/neo/pull/15343) |
+| **[Tether](https://github.com/FastCrest/tether)** | CLI: switched to `RichHandler` logging | [#259](https://github.com/FastCrest/tether/pull/259) |
+| **[vizb](https://github.com/goptics/vizb)** | Rounded on-chart value labels to 2 decimals | [#338](https://github.com/goptics/vizb/pull/338) |
+| **[Prism Platform](https://github.com/NovaCode37/Prism-platform)** (OSINT) | Tests pinning `detect_type` behaviour | [#339](https://github.com/NovaCode37/Prism-platform/pull/339) |
+| **[Avenx.js](https://github.com/Avenx-JS/avenx-js)** | Doc corrections for `mount()` and provide/inject warning | [#379](https://github.com/Avenx-JS/avenx-js/pull/379) , [#476](https://github.com/Avenx-JS/avenx-js/pull/476) |
+| **[KanaDojo](https://github.com/lingdojo/kana-dojo)** | Content contributions (grammar and cultural etiquette) | [#22291](https://github.com/lingdojo/kana-dojo/pull/22291) , [#22294](https://github.com/lingdojo/kana-dojo/pull/22294) , [#23092](https://github.com/lingdojo/kana-dojo/pull/23092) |
 
+<!-- **[See every merged PR →](https://github.com/pulls?q=is%3Apr+author%3Amsranjana+is%3Amerged+-user%3Amsranjana)**-->
+
+---
+
+##  Tech Stack
 <table>
   <tr>
     <td><b>Languages</b></td>
@@ -65,4 +101,31 @@
     </td>
   </tr>
 </table>
+
+
+
+---
+<!--
+##  What I Build
+
+- **LLM routing and optimization gateway:** Go service with Python components for routing and optimizing LLM calls
+- **Computer-vision safety detection:** YOLO-based PPE detection (helmets, jackets) running on GPU infrastructure
+- **Health-data platform integrations:** wearables (Terra API) feeding patient and doctor dashboards, plus HIPAA-style audit logging with 6-year retention
+- **ML research:** breathing-pattern analysis pipeline (DIBH) during research internship at NITK Surathkal
+
+---
+
+##  Let's Connect
+
+Hiring for **software engineering or AI/ML**? Want to collaborate on open source? I'd love to talk.
+
+[![Portfolio](https://img.shields.io/badge/-ranjanams.tech-0A0A0A?style=flat-square)](https://ranjanams.tech)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/ranjanams)
+-->
+<!-- <div align="center">
+
+⭐ *If something here is useful to you, a star is always appreciated.*
+
+</div> -->
+
 
