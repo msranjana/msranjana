@@ -47,7 +47,7 @@ Below are few merged PRs
 | **[vizb](https://github.com/goptics/vizb)** | Rounded on-chart value labels to 2 decimals | [#338](https://github.com/goptics/vizb/pull/338) |
 | **[Prism Platform](https://github.com/NovaCode37/Prism-platform)** (OSINT) | Tests pinning `detect_type` behaviour | [#339](https://github.com/NovaCode37/Prism-platform/pull/339) |
 | **[Avenx.js](https://github.com/Avenx-JS/avenx-js)** | Doc corrections for `mount()` and provide/inject warning | [#379](https://github.com/Avenx-JS/avenx-js/pull/379) , [#476](https://github.com/Avenx-JS/avenx-js/pull/476) |
-| **[KanaDojo](https://github.com/lingdojo/kana-dojo)** | Content contributions (grammar and cultural etiquette) | [#22291](https://github.com/lingdojo/kana-dojo/pull/22291) , [#22294](https://github.com/lingdojo/kana-dojo/pull/22294) , [#23092](https://github.com/lingdojo/kana-dojo/pull/23092) |
+
 
 <!-- **[See every merged PR →](https://github.com/pulls?q=is%3Apr+author%3Amsranjana+is%3Amerged+-user%3Amsranjana)**-->
 
